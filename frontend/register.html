@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — Kirana Cart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <div class="mark">Kirana<span>Cart</span></div>
+      <div class="sub">Your neighbourhood store, online</div>
+    </a>
+    <nav class="nav-actions" id="nav-actions"></nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="auth-wrap">
+    <h1>Create your account</h1>
+    <p class="lead">Takes less than a minute.</p>
+    <div id="form-msg" class="form-msg"></div>
+    <form id="register-form">
+      <div class="field">
+        <label for="name">Full name</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" minlength="6" required>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Create Account</button>
+    </form>
+    <div class="switch-link">Already have an account? <a href="login.html">Log in</a></div>
+  </div>
+</main>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
