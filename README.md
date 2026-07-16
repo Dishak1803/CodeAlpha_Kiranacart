@@ -1,5 +1,5 @@
-# Kirana Cart — Simple E-commerce Store
-CodeAlpha Full Stack Development Internship — Task 1
+# Kirana Cart - Simple E-commerce Store
+CodeAlpha Full Stack Development Internship - Task 1
 
 A basic e-commerce store with product listings, product detail pages, cart, user auth, and order processing, built with Node.js/Express/MySQL on the backend and vanilla HTML/CSS/JS on the frontend.
 
@@ -87,7 +87,3 @@ If your backend runs on a different port, update `API_BASE` in `frontend/js/api.
 | POST | /api/orders | Yes | Place order (checkout) |
 | GET | /api/orders | Yes | Order history |
 
-## Notes for Submission
-- Rename this folder / repo to `CodeAlpha_EcommerceStore` before pushing to GitHub (per the task instructions).
-- Record a short screen recording walking through: browse products → sign up → add to cart → checkout → view order history.
-- Post the video + GitHub link on LinkedIn tagging @CodeAlpha.
