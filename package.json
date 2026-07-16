@@ -1,0 +1,24 @@
+{
+  "name": "codealpha_ecommercestore",
+  "version": "1.0.0",
+  "description": "CodeAlpha Full Stack Development Internship - Task 1",
+  "main": "index.js",
+  "scripts": {
+  "dev": "concurrently \"npm start --prefix backend\" \"npx serve frontend\""
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dishak1803/CodeAlpha_Kiranacart.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dishak1803/CodeAlpha_Kiranacart/issues"
+  },
+  "homepage": "https://github.com/Dishak1803/CodeAlpha_Kiranacart#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}
